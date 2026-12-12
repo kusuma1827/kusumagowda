@@ -37,8 +37,7 @@ Aspiring AI/ML Engineer | GenAI Enthusiast | Software Developer
 🌐 Connect With Me
 
 * GitHub: https://github.com/kusuma1827
-* LinkedIn: Add your LinkedIn profile URL here.
-* LeetCode: Add your LeetCode profile URL here.
+* LinkedIn:https://www.linkedin.com/in/kusuma-rani-p-8221ba300?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 
 💡 My Philosophy
 
